@@ -20,9 +20,11 @@ Keep your favorite windows always on top.
 
 ### Download
 
-The v1.0.0 public test release is being prepared.
+The v1.0.0 public beta is now available.
 
-[Releases](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
+[Download CHAPPY PIN v1.0.0 — Public Beta 1](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.1)
+
+[All releases](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 
 ### Requirements
 
@@ -37,6 +39,12 @@ The installer is unsigned. Windows SmartScreen may display a warning or block ex
 [Report a bug](https://github.com/vanilla5863-code/CHAPPY-PIN/issues)
 
 Please include your Windows version, application version, affected application and steps to reproduce. Remove personal information from screenshots and logs.
+
+### License
+
+[Software License Agreement](LICENSE.md)
+
+Free for personal and commercial use.
 
 ## 日本語
 
@@ -54,9 +62,11 @@ CHAPPY PINは、対応ウィンドウを最前面に固定できるWindows 11向
 
 ### ダウンロード
 
-v1.0.0 公開テスト版を準備中です。
+v1.0.0 公開テスト版を配布中です。
 
-[ダウンロードページ](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
+[CHAPPY PIN v1.0.0 公開テスト版1をダウンロード](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.1)
+
+[すべてのリリース](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 
 ### 動作環境
 
@@ -72,6 +82,12 @@ v1.0.0 公開テスト版を準備中です。
 
 Windowsのバージョン、CHAPPY PINのバージョン、対象アプリ、再現手順を記載してください。画像やログに含まれる個人情報は投稿前に伏せてください。
 
+### 利用規約
+
+[ソフトウェア利用規約](LICENSE.md)
+
+個人利用・業務利用・商用利用を問わず、無料で使用できます。
+
 ### Supported languages / 対応言語
 
 日本語 / English / 简体中文 / 繁體中文 / 한국어 / Deutsch / Français / Español / Português (Brasil) / Русский
@@ -84,13 +100,14 @@ Windowsのバージョン、CHAPPY PINのバージョン、対象アプリ、再
 - 他PC・高DPI環境・長時間使用時の安定性は未検証です。
 - ウィンドウ移動・サイズ変更時にピンが一時的にちらつく場合があります。
 
- ### Support / サポート
+### Support / サポート
 
 For bug reports, questions and feature requests, please contact us via DM on X.
 
 不具合報告・ご質問・機能追加のご要望は、XのDMまでお気軽にご連絡ください。
 
 X: [@seiichi5863](https://x.com/seiichi5863)
+
 ---
 
 Developed by **CHAPPY LAB**.
