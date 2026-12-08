@@ -1,2 +1,89 @@
-# CHAPPY-PIN
-A free window pinning tool for Windows 11. Keep your favorite windows always on top. Developed by CHAPPY LAB. Supports 10 languages.
+# 📌 CHAPPY PIN
+
+**A free window pinning tool for Windows 11 — developed by CHAPPY LAB.**
+
+[English](#english) | [日本語](#日本語)
+
+## English
+
+Keep your favorite windows always on top.
+
+### Features
+
+- Supports Google Chrome, Microsoft Edge, File Explorer and Windows Terminal (PowerShell).
+- Left-click to pin or unpin a window.
+- Right-click to customize pin colors and position.
+- System tray controls for pause, resume, release all pins and exit.
+- Optional automatic startup with Windows.
+- Automatic pin release during normal shutdown and uninstall.
+- Supports 10 languages.
+
+### Download
+
+The v1.0.0 public test release is being prepared.
+
+[Releases](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
+
+### Requirements
+
+- Windows 11 (initially tested on x64).
+- Windows PowerShell 5.1.
+- [PowerShell 7](https://learn.microsoft.com/powershell/scripting/install/installing-powershell-on-windows).
+
+The installer is unsigned. Windows SmartScreen may display a warning or block execution. Do not disable security protections.
+
+### Bug reports
+
+[Report a bug](https://github.com/vanilla5863-code/CHAPPY-PIN/issues)
+
+Please include your Windows version, application version, affected application and steps to reproduce. Remove personal information from screenshots and logs.
+
+## 日本語
+
+CHAPPY PINは、対応ウィンドウを最前面に固定できるWindows 11向けの無料ツールです。
+
+### 主な機能
+
+- Chrome・Edge・エクスプローラー・Windows Terminal（PowerShell）対応
+- 左クリックで固定・解除
+- 右クリックでピンの色・位置を調整
+- タスクトレイから一時停止・再開・全固定解除・終了
+- Windows起動時の自動起動（任意）
+- 正常終了・アンインストール時の自動固定解除
+- 全10言語対応
+
+### ダウンロード
+
+v1.0.0 公開テスト版を準備中です。
+
+[ダウンロードページ](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
+
+### 動作環境
+
+- Windows 11（初期検証はx64環境）
+- Windows PowerShell 5.1
+- [PowerShell 7](https://learn.microsoft.com/ja-jp/powershell/scripting/install/installing-powershell-on-windows)
+
+インストーラーは電子署名されていません。Windowsのセキュリティ警告や実行制限が発生する場合があります。保護機能を無効化しないでください。
+
+### 不具合報告
+
+[不具合を報告する](https://github.com/vanilla5863-code/CHAPPY-PIN/issues)
+
+Windowsのバージョン、CHAPPY PINのバージョン、対象アプリ、再現手順を記載してください。画像やログに含まれる個人情報は投稿前に伏せてください。
+
+### Supported languages / 対応言語
+
+日本語 / English / 简体中文 / 繁體中文 / 한국어 / Deutsch / Français / Español / Português (Brasil) / Русский
+
+### Known limitations / 既知の制限
+
+- Compatibility with other PCs and all DPI settings is not yet verified.
+- Window movement or resizing may cause temporary pin flickering.
+- Long-term stability is still being evaluated.
+- 他PC・高DPI環境・長時間使用時の安定性は未検証です。
+- ウィンドウ移動・サイズ変更時にピンが一時的にちらつく場合があります。
+
+---
+
+Developed by **CHAPPY LAB**.
