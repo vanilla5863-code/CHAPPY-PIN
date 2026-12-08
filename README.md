@@ -84,6 +84,13 @@ Windowsのバージョン、CHAPPY PINのバージョン、対象アプリ、再
 - 他PC・高DPI環境・長時間使用時の安定性は未検証です。
 - ウィンドウ移動・サイズ変更時にピンが一時的にちらつく場合があります。
 
+ ### Support / サポート
+
+For bug reports, questions and feature requests, please contact us via DM on X.
+
+不具合報告・ご質問・機能追加のご要望は、XのDMまでお気軽にご連絡ください。
+
+X: [@seiichi5863](https://x.com/seiichi5863)
 ---
 
 Developed by **CHAPPY LAB**.
