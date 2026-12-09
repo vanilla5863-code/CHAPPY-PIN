@@ -10,7 +10,7 @@ Keep your favorite windows always on top.
 
 ### Features
 
-- Supports Google Chrome, Microsoft Edge, File Explorer and Windows Terminal (PowerShell).
+- Supports Google Chrome, Microsoft Edge, File Explorer, Windows Terminal (PowerShell), and Microsoft Photos.
 - Left-click to pin or unpin a window.
 - Right-click to customize pin colors and position.
 - System tray controls for pause, resume, release all pins and exit.
@@ -20,9 +20,11 @@ Keep your favorite windows always on top.
 
 ### Download
 
-The v1.0.0 public beta is now available.
+Public Beta 2 is now available.
 
-[Download CHAPPY PIN v1.0.0 — Public Beta 1](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.1)
+[Download CHAPPY PIN v1.0.0 — Public Beta 2](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.2)
+
+Please uninstall the previous version before installing this update.
 
 [All releases](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 
@@ -52,7 +54,7 @@ CHAPPY PINは、対応ウィンドウを最前面に固定できるWindows 11向
 
 ### 主な機能
 
-- Chrome・Edge・エクスプローラー・Windows Terminal（PowerShell）対応
+- Chrome・Edge・エクスプローラー・Windows Terminal（PowerShell）・Microsoft フォト対応
 - 左クリックで固定・解除
 - 右クリックでピンの色・位置を調整
 - タスクトレイから一時停止・再開・全固定解除・終了
@@ -62,9 +64,11 @@ CHAPPY PINは、対応ウィンドウを最前面に固定できるWindows 11向
 
 ### ダウンロード
 
-v1.0.0 公開テスト版を配布中です。
+v1.0.0 公開テスト版2を配布中です。
 
-[CHAPPY PIN v1.0.0 公開テスト版1をダウンロード](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.1)
+[CHAPPY PIN v1.0.0 公開テスト版2をダウンロード](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.2)
+
+旧バージョンをアンインストールしてから、新しいバージョンをインストールしてください。
 
 [すべてのリリース](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 
