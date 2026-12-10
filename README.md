@@ -1,16 +1,14 @@
 # 📌 CHAPPY PIN
 
-## ⬇️ 最新版のダウンロードはこちら / Download here
+## ⬇️ 最新版のダウンロードはこちら
 
-[![最新版を無料ダウンロード](https://img.shields.io/badge/最新版を無料ダウンロード-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)
+[![最新版を無料ダウンロード](assets/download-button.svg)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)
 
-**[ダウンロードはこちら（無料）](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)** / [Download installer (FREE)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)
+**[ダウンロードはこちら（無料）](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)**
 
 Windows 11 · Public Beta 2 · EXE
 
-上の緑色のボタンをクリックすると、インストーラーのダウンロードが始まります。
-
-Click the green button above to download the installer.
+上の緑色のボタンをクリックすると、ダウンロードが始まります。
 
 ---
 
