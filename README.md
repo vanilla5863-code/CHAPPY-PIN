@@ -2,7 +2,7 @@
 
 ## ⬇️ 最新版のダウンロードはこちら
 
-[![最新版を無料ダウンロード](assets/download-button.svg)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)
 
 **[ダウンロードはこちら（無料）](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)**
 
