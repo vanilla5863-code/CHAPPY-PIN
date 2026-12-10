@@ -1,5 +1,18 @@
 # 📌 CHAPPY PIN
 
+[![Downloads](https://img.shields.io/badge/Downloads-6-4c1)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
+[![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-PIN?include_prereleases&label=Version)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
+![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4)
+![Price](https://img.shields.io/badge/Price-FREE-4c1)
+![Languages](https://img.shields.io/badge/Languages-10-9755cc)
+
+[![Download](https://img.shields.io/badge/Download-Public%20Beta%202-238636?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)
+
+[Release notes / 更新履歴](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
+
+Unsigned installer. Do not disable Windows security protections. Uninstall the previous version before updating.  
+未署名のインストーラーです。Windowsの保護機能を無効化しないでください。更新前に旧版をアンインストールしてください。
+
 **A free window pinning tool for Windows 11 — developed by CHAPPY LAB.**
 
 [English](#english) | [日本語](#日本語)
