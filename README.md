@@ -12,7 +12,7 @@ Windows 11 · Public Beta 6 · EXE
 
 ---
 
-[![Downloads](https://img.shields.io/badge/Downloads-21-4c1)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
+[![Downloads](https://img.shields.io/badge/Downloads-24-4c1)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 [![Version](https://img.shields.io/github/v/release/vanilla5863-code/CHAPPY-PIN?include_prereleases&label=Version)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 ![OS](https://img.shields.io/badge/OS-Windows%2011-0078d4)
 ![Price](https://img.shields.io/badge/Price-FREE-4c1)
