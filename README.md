@@ -2,11 +2,11 @@
 
 ## ⬇️ 最新版のダウンロードはこちら
 
-[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)
+[![最新版を無料ダウンロード](assets/download-button-bilingual.svg)](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.6/CHAPPY_PIN_v1.0.0-beta.6_Setup.exe)
 
-**[ダウンロードはこちら（無料）](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.2/CHAPPY_PIN_v1.0.0-beta.2_Setup.exe)**
+**[ダウンロードはこちら（無料）](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/download/v1.0.0-beta.6/CHAPPY_PIN_v1.0.0-beta.6_Setup.exe)**
 
-Windows 11 · Public Beta 2 · EXE
+Windows 11 · Public Beta 6 · EXE
 
 上の緑色のボタンをクリックすると、ダウンロードが始まります。
 
@@ -20,8 +20,8 @@ Windows 11 · Public Beta 2 · EXE
 
 [Release notes / 更新履歴](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 
-Unsigned installer. Do not disable Windows security protections. Uninstall the previous version before updating.  
-未署名のインストーラーです。Windowsの保護機能を無効化しないでください。更新前に旧版をアンインストールしてください。
+Unsigned installer. Do not disable Windows security protections. Existing beta.5 users should use automatic updates if enabled; do not install over an existing installation.  
+未署名のインストーラーです。Windowsの保護機能を無効化しないでください。beta.5からは自動アップデートを利用してください（有効時）。既存環境への上書きインストールは避けてください。
 
 **A free window pinning tool for Windows 11 — developed by CHAPPY LAB.**
 
@@ -43,11 +43,11 @@ Keep your favorite windows always on top.
 
 ### Download
 
-Public Beta 2 is now available.
+Public Beta 6 is now available.
 
-[Download CHAPPY PIN v1.0.0 — Public Beta 2](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.2)
+[Download CHAPPY PIN v1.0.0 — Public Beta 6](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.6)
 
-Please uninstall the previous version before installing this update.
+For new installations, use Setup.exe. Existing beta.5 users can use the optional automatic update, applied on the next launch after preparation. Live public automatic migration is not yet verified. If migration fails, see the repair ZIP and instructions in the Beta 6 release notes. Users on beta.2 or earlier should back up settings and migrate manually.
 
 [All releases](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 
@@ -87,11 +87,11 @@ CHAPPY PINは、対応ウィンドウを最前面に固定できるWindows 11向
 
 ### ダウンロード
 
-v1.0.0 公開テスト版2を配布中です。
+v1.0.0 公開テスト版6を配布中です。
 
-[CHAPPY PIN v1.0.0 公開テスト版2をダウンロード](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.2)
+[CHAPPY PIN v1.0.0 公開テスト版6をダウンロード](https://github.com/vanilla5863-code/CHAPPY-PIN/releases/tag/v1.0.0-beta.6)
 
-旧バージョンをアンインストールしてから、新しいバージョンをインストールしてください。
+新規インストールにはSetup.exeを使用してください。beta.5では自動アップデートを有効にしている場合、準備完了後の次回起動時に適用されます。公開環境での実自動移行は未確認です。移行に失敗した場合はbeta.6のリリースノートに記載された修復ZIPと手順を参照してください。beta.2以前は設定をバックアップして手動で移行してください。
 
 [すべてのリリース](https://github.com/vanilla5863-code/CHAPPY-PIN/releases)
 
